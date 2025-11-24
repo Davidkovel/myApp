@@ -45,15 +45,15 @@ export default function App() {
   return (
     <View style={[styles.container, { backgroundColor: bgColor }]}>
       
-      {/* Кнопка змінити колір */}
+      {/* Button to change color */}
       <TouchableOpacity style={styles.button} onPress={randomColor}>
         <Text style={styles.btnText}>Змінити колір</Text>
       </TouchableOpacity>
 
-      {/* Лічильник */}
+      {/* Counter */}
       <Text style={styles.counter}>Кліків: {clickCount}</Text>
 
-      {/* Поле вводу + список */}
+      {/* Text input */}
       <TextInput
         style={styles.input}
         placeholder="Введіть текст і натисніть Enter"
@@ -70,7 +70,7 @@ export default function App() {
         keyExtractor={(item, index) => index.toString()}
       />
 
-      {/* Зображення з ефектом наведення */}
+      {/* Image */}
       <TouchableOpacity
         onPressIn={() => setHover(true)}
         onPressOut={() => setHover(false)}
